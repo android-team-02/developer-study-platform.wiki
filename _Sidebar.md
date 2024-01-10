@@ -17,6 +17,8 @@
 <summary>Week 1</summary>
 <div markdown="1">
 
+- [Day 1](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-1)
+
 </div>
 </details>
 
