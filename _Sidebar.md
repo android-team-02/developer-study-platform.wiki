@@ -18,6 +18,15 @@
 <div markdown="1">
 
 - [Day 1](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-1)
+- [Day 2](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-2)
+- [Day 3](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-3)
+
+</div>
+</details>
+
+<details>
+<summary>Week 2</summary>
+<div markdown="1">
 
 </div>
 </details>
