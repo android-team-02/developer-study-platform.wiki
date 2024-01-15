@@ -28,6 +28,8 @@
 <summary>Week 2</summary>
 <div markdown="1">
 
+- [Day 4](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-4)
+
 </div>
 </details>
 
