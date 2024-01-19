@@ -32,6 +32,7 @@
 - [Day 5](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-5)
 - [Day 6](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-6)
 - [Day 7](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-7)
+- [Day 8](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-8)
 
 </div>
 </details>
