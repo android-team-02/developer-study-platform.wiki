@@ -37,6 +37,15 @@
 </div>
 </details>
 
+<details>
+<summary>Week 3</summary>
+<div markdown="1">
+
+- [Day 9](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-9)
+
+</div>
+</details>
+
 ## 🐶 Tech Blog
 
 ### 공세영
