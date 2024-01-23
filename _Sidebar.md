@@ -42,6 +42,7 @@
 <div markdown="1">
 
 - [Day 9](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-9)
+- [Day 10](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-10)
 
 </div>
 </details>
