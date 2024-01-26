@@ -3,6 +3,7 @@
 - [기술 스택 선정 이유](https://github.com/android-team-02/developer-study-platform/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [Figma](https://www.figma.com/file/6OiGjptxFmgjVaQQYEhNox/%EA%B0%9C%EB%B0%9C%EC%86%8C?type=design&node-id=0%3A1&mode=design&t=MLmRocyCO6cGqnXN-1)
 - [기능 명세서](https://docs.google.com/spreadsheets/d/1eLaY6TFzj019XfqGe1Y30XNti2dPrynEqTZvLKCLkqI/edit?usp=sharing)
+- [테스트 케이스](https://docs.google.com/spreadsheets/d/1gg60z85Ahme7DBGO-xrE7HQNZvvBgFtQ8UmMzrcfdzg/edit?usp=sharing)
 
 ## 📕 Rule
 - [그라운드 룰](https://github.com/android-team-02/developer-study-platform/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
