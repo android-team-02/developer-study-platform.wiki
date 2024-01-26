@@ -45,6 +45,14 @@
 - [Day 10](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-10)
 - [Day 11](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-11)
 - [Day 12](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-12)
+- [Day 13](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-13)
+
+</div>
+</details>
+
+<details>
+<summary>Week 4</summary>
+<div markdown="1">
 
 </div>
 </details>
