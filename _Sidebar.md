@@ -55,6 +55,8 @@
 <summary>Week 4</summary>
 <div markdown="1">
 
+- [Day 14](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-14)
+
 </div>
 </details>
 
