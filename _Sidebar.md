@@ -57,6 +57,7 @@
 
 - [Day 14](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-14)
 - [Day 15](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-15)
+- [Day 16](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-16)
 
 </div>
 </details>
