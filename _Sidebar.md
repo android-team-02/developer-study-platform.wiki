@@ -69,6 +69,18 @@
 <div markdown="1">
 
 - [Day 19](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-19)
+- [Day 20](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-20)
+- [Day 21](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-21)
+- [Day 22](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-22)
+
+</div>
+</details>
+
+<details>
+<summary>Week 6</summary>
+<div markdown="1">
+
+- [Day 23](https://github.com/android-team-02/developer-study-platform/wiki/Daily-Scrum#-day-23)
 
 </div>
 </details>
