@@ -90,6 +90,7 @@
 ### 공세영
 
 ### 김유경
+- [FCM 그룹 채팅 알림](https://github.com/android-team-02/developer-study-platform/wiki/FCM-%EA%B7%B8%EB%A3%B9-%EC%B1%84%ED%8C%85-%EC%95%8C%EB%A6%BC)
 
 ### 민수현
 
